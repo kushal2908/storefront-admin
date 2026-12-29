@@ -1,1 +1,16 @@
 @import "tailwindcss";
+
+:root {
+    --background: #ffffff;
+    --foreground: #171717;
+}
+
+
+@theme {
+    --color-primary: oklch(50.8% 0.118 165.612);
+    --color-secondary: oklch(97% 0.014 254.604);
+    --color-success: #22c55e;
+    --color-warning: #eab308;
+    --color-destructive: #ef4444;
+
+}
