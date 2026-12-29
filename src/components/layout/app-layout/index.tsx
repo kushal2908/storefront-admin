@@ -72,7 +72,7 @@ export default function AppLayout() {
                         menuButtonRef={toggleButtonRef}
                     />
 
-                    <main id="main-content" tabIndex={-1} className="flex-1 px-4 py-6 focus:outline-none sm:px-6 lg:px-8">
+                    <main id="main-content" tabIndex={-1} className="flex-1 p-3 focus:outline-none">
                         <Outlet />
                     </main>
 

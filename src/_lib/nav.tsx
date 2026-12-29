@@ -11,8 +11,8 @@ export const SIDEBAR_MENU = [
         permission: '',
         children: [
             {
-                label: '',
-                url: '',
+                label: 'Finance',
+                url: '/finance/list',
                 permission: '',
             },
         ],
